@@ -16,7 +16,6 @@ I build fast, responsive and accessible websites and web apps.
 My main focus is the front-end: clean HTML/CSS, modern JavaScript and React,
 and I am comfortable on the back-end with Laravel and Django.
 
-- 🔨 Currently: front-end for a property-management SaaS platform: new pages, a video lessons library, SEO and performance
 - 🎓 SoftUni: Python Web (Django, PostgreSQL), ReactJS, HTML & CSS
 - 📚 Udemy: Laravel, Next.js and modern JavaScript
 
