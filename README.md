@@ -36,11 +36,3 @@ and I am comfortable on the back-end with Laravel and Django.
 ### 💡 How I work
 
 `semantic HTML` · `BEM & design tokens` · `ES modules` · `mobile-first` · `accessibility` · `SEO` · `WebP & lazy loading`
-
----
-
-<div align="center">
-
-📫 Open to front-end and web projects. Feel free to reach out.
-
-</div>
